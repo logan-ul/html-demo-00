@@ -1,0 +1,11 @@
+#restrict-size {
+  padding: 10px;
+  margin: 10px;
+  background-color: chartreuse;
+  border: 3px dotted red;
+}
+
+body {
+  background-image: url("3975.pngs");
+  background-position: center;
+}
